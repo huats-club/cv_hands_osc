@@ -5,3 +5,4 @@ pynput==1.8.1
 numpy==2.2.6
 pygrabber==0.2
 python-osc==1.8.1
+pygame==2.6.1
